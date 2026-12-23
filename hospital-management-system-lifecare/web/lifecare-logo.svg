@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Life Care Hospital logo">
+  <title>Life Care Hospital</title>
+  <defs>
+    <linearGradient id="lcRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="lcHeart" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer ring -->
+  <circle cx="60" cy="60" r="58" fill="url(#lcRing)"/>
+  <circle cx="60" cy="60" r="52.5" fill="#ffffff"/>
+  <circle cx="60" cy="60" r="49.5" fill="none" stroke="url(#lcRing)" stroke-width="0.9"/>
+
+  <!-- heart -->
+  <path d="M60,82 C34,64 30,46 40,36 C47,29 57,31 60,40 C63,31 73,29 80,36 C90,46 86,64 60,82 Z" fill="url(#lcHeart)"/>
+
+  <!-- medical cross cut out of the heart -->
+  <path d="M55,46 h10 v9 h9 v10 h-9 v9 h-10 v-9 h-9 v-10 h9 Z" fill="#ffffff"/>
+
+  <!-- pulse / life line -->
+  <path d="M26,66 h10 l5,-9 l6,16 l5,-22 l6,15 h36" fill="none" stroke="url(#lcRing)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Care Hospital — Hospital Management System</title>
+  <!-- Browser-tab icon: Life Care logo embedded right here (no separate icon file needed, so an old icon file cannot show up) -->
+  <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="locked">
+  <!-- Login screen: the whole app is hidden until the security password is entered -->
+  <div class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <img src="/lifecare-logo.svg" alt="Life Care Hospital" class="login-logo" />
+      <h1>Life Care Hospital</h1>
+      <p class="muted">Hospital Management System &mdash; enter the security password to continue.</p>
+      <form id="loginForm" class="login-form" autocomplete="off">
+        <input type="password" id="loginPasswordInput" placeholder="Security password" required autocomplete="new-password" />
+        <button type="submit" class="btn btn-primary" id="loginBtn">Unlock</button>
+      </form>
+      <div class="lock-error" id="loginError" role="alert"></div>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="/lifecare-logo.svg" alt="Life Care Hospital Logo" class="brand-logo" />
+        <div>
+          <div class="brand-title">Life Care Hospital</div>
+          <div class="brand-sub">Hospital Management</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-tab="dashboard">
+          <span class="nav-dot"></span> Dashboard
+        </button>
+        <button class="nav-item" data-tab="patients">
+          <span class="nav-dot"></span> Patients &amp; EMR
+        </button>
+        <button class="nav-item" data-tab="staff">
+          <span class="nav-dot"></span> Doctors &amp; Nurses
+        </button>
+        <button class="nav-item" data-tab="appointments">
+          <span class="nav-dot"></span> Appointments
+        </button>
+        <button class="nav-item" data-tab="billing">
+          <span class="nav-dot"></span> Billing &amp; Invoices
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-outline btn-sm" onclick="openPasswordModal()">Change login password</button>
+        <button class="btn btn-outline btn-sm" onclick="lockApp()">Lock app</button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Hospital Overview</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-outline" onclick="openModal('appointmentModal')">+ Book Appointment</button>
+          <button class="btn btn-primary" onclick="openModal('patientModal')">+ Register Patient</button>
+        </div>
+      </header>
+
+      <!-- TAB 1: DASHBOARD -->
+      <section class="tab-panel active" id="tab-dashboard">
+        <div class="kpi-grid" id="kpiGrid"></div>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="card-header">
+              <h2>Upcoming &amp; Recent Appointments</h2>
+              <button class="btn btn-ghost btn-sm" onclick="switchTab('appointments')">View all</button>
+            </div>
+            <div id="dashAppointments"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Inpatient Ward Occupancy</h2>
+              <button class="btn btn-ghost btn-sm" onclick="switchTab('patients')">Manage wards</button>
+            </div>
+            <div id="dashWards"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: PATIENTS & EMR -->
+      <section class="tab-panel" id="tab-patients">
+        <div class="toolbar">
+          <div class="search-box">
+            <input type="text" id="patientSearch" placeholder="Search by ID, name, CNIC, phone, or disease..." />
+          </div>
+          <button class="btn btn-primary" onclick="openModal('patientModal')">+ New Patient</button>
+        </div>
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Patient &amp; CNIC</th>
+                  <th>Blood</th>
+                  <th>Disease / Symptom</th>
+                  <th>Ward / Status</th>
+                  <th>EMR Records</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="patientsTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: DOCTORS & NURSES -->
+      <section class="tab-panel" id="tab-staff">
+        <div id="staffGate" class="staff-gate">
+          <form id="staffGateForm" class="staff-gate-card" autocomplete="off">
+            <h3>Doctors &amp; Nurses &mdash; Protected</h3>
+            <p>Enter the Doctors &amp; Nurses security password to continue.</p>
+            <input type="password" id="staffGateInput" placeholder="Doctors &amp; Nurses password" autocomplete="off" required />
+            <div class="lock-error" id="staffGateError"></div>
+            <button type="submit" class="btn btn-primary" id="staffGateBtn">Unlock</button>
+          </form>
+        </div>
+        <div id="staffContent" style="display:none">
+          <div class="staff-bar">
+            <button class="btn btn-outline btn-sm" onclick="openStaffPasswordModal()">Change Doctors &amp; Nurses password</button>
+            <button class="btn btn-outline btn-sm" onclick="lockStaff()">Lock this page</button>
+          </div>
+          <div class="toolbar">
+            <h2>Doctors <span class="badge badge-info">Person → MedicalStaff → Doctor</span></h2>
+            <button class="btn btn-primary" onclick="openDoctorModal()">+ Add Doctor</button>
+          </div>
+          <div class="card-grid" id="doctorsGrid"></div>
+
+          <div class="toolbar" style="margin-top: 24px;">
+            <h2>Nursing Staff <span class="badge badge-info">Person → MedicalStaff → Nurse</span></h2>
+            <button class="btn btn-outline" onclick="openNurseModal()">+ Add Nurse</button>
+          </div>
+          <div class="card-grid" id="nursesGrid"></div>
+        </div>
+      </section>
+
+      <!-- TAB 4: APPOINTMENTS -->
+      <section class="tab-panel" id="tab-appointments">
+        <div class="toolbar">
+          <div class="muted">Smart shift + disease auto-doctor matching, Emergency walk-in mode &amp; printable consultation slip</div>
+          <button class="btn btn-primary" onclick="openModal('appointmentModal')">+ Schedule Appointment</button>
+        </div>
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Patient</th>
+                  <th>Doctor / Room / Shift</th>
+                  <th>Date &amp; Slot</th>
+                  <th>Disease / Reason</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="appointmentsTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: BILLING -->
+      <section class="tab-panel" id="tab-billing">
+        <div class="toolbar">
+          <div class="muted">Polymorphic <code>Billable*</code> dispatch across <code>OutpatientBill</code> &amp; <code>InpatientBill</code></div>
+          <button class="btn btn-primary" onclick="openModal('billModal')">+ Generate Bill</button>
+        </div>
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Bill ID</th>
+                  <th>Type</th>
+                  <th>Patient</th>
+                  <th>Date</th>
+                  <th>Subtotal</th>
+                  <th>Tax (5%)</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="billsTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODALS -->
+  <div class="modal-backdrop" id="patientModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Register New Patient</h3>
+        <button class="close-btn" onclick="closeModal('patientModal')">&times;</button>
+      </div>
+      <form id="patientForm" class="modal-body">
+        <div class="form-grid">
+          <label>Full Name <input name="name" required placeholder="e.g. Omar Farooq" /></label>
+          <label>Age <input name="age" type="number" min="0" max="130" required /></label>
+          <label>Gender
+            <select name="gender">
+              <option>Male</option>
+              <option>Female</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Phone (11 digits)
+            <input name="phone" required maxlength="12" placeholder="0300-1234567" />
+            <span class="field-hint">Pakistan mobile: exactly 11 digits</span>
+          </label>
+          <label>CNIC (13 digits)
+            <input name="cnic" required maxlength="15" placeholder="35202-1234567-1" />
+            <span class="field-hint">Pakistan CNIC: exactly 13 digits</span>
+          </label>
+          <label>Blood Group (Optional)
+            <select name="bloodGroup">
+              <option value="">Not Specified (Optional)</option>
+              <option>O+</option><option>O-</option>
+              <option>A+</option><option>A-</option>
+              <option>B+</option><option>B-</option>
+              <option>AB+</option><option>AB-</option>
+            </select>
+          </label>
+          <label class="full">Disease / Primary Symptom
+            <input name="primarySymptom" list="diseaseSuggestions" required placeholder="e.g. Chest pain, Migraine, High fever, Knee pain..." />
+            <datalist id="diseaseSuggestions">
+              <option value="Chest tightness & heart palpitations"></option>
+              <option value="Recurring migraine & headache"></option>
+              <option value="High fever & throat infection"></option>
+              <option value="Child fever & cough"></option>
+              <option value="Knee joint pain & fracture"></option>
+              <option value="Skin rash & allergy"></option>
+            </datalist>
+          </label>
+          <label>Admit Immediately?
+            <select name="admitted" id="patientAdmitSelect">
+              <option value="false">No (Outpatient)</option>
+              <option value="true">Yes (Inpatient Room)</option>
+            </select>
+          </label>
+          <label id="patientRoomWrap" style="display:none;">Assigned Room Number
+            <input name="assignedRoom" type="number" min="1" placeholder="e.g. 205" />
+          </label>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeModal('patientModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Register Patient</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="passwordModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Change App Login Password</h3>
+        <button class="close-btn" onclick="closeModal('passwordModal')">&times;</button>
+      </div>
+      <form id="passwordForm" class="modal-body" autocomplete="off">
+        <div class="form-grid">
+          <label class="full">Current password <input type="password" name="currentPassword" required autocomplete="off" /></label>
+          <label class="full">New password <input type="password" name="newPassword" minlength="8" required autocomplete="new-password" />
+            <span class="field-hint">At least 8 characters</span></label>
+          <label class="full">Confirm new password <input type="password" name="confirmPassword" minlength="8" required autocomplete="new-password" /></label>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeModal('passwordModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Password</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="staffPasswordModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Change Doctors &amp; Nurses Password</h3>
+        <button class="close-btn" onclick="closeModal('staffPasswordModal')">&times;</button>
+      </div>
+      <form id="staffPasswordForm" class="modal-body" autocomplete="off">
+        <div class="form-grid">
+          <label class="full">Current Doctors &amp; Nurses password <input type="password" name="currentPassword" required autocomplete="off" /></label>
+          <label class="full">New password <input type="password" name="newPassword" minlength="8" required autocomplete="new-password" />
+            <span class="field-hint">At least 8 characters</span></label>
+          <label class="full">Confirm new password <input type="password" name="confirmPassword" minlength="8" required autocomplete="new-password" /></label>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeModal('staffPasswordModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Password</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="doctorModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="doctorModalTitle">Add Doctor</h3>
+        <button class="close-btn" onclick="closeModal('doctorModal')">&times;</button>
+      </div>
+      <form id="doctorForm" class="modal-body">
+        <input type="hidden" name="id" id="doctorIdInput" />
+        <div class="form-grid">
+          <label>Full Name <input name="name" required placeholder="e.g. Kamran Qureshi" /></label>
+          <label>Age <input name="age" type="number" min="22" max="90" required /></label>
+          <label>Gender
+            <select name="gender"><option>Male</option><option>Female</option></select>
+          </label>
+          <label>Phone (11 digits)
+            <input name="phone" required maxlength="12" placeholder="0321-5551234" />
+            <span class="field-hint">Exactly 11 digits</span>
+          </label>
+          <label>CNIC (13 digits)
+            <input name="cnic" required maxlength="15" placeholder="35202-1234567-1" />
+            <span class="field-hint">Exactly 13 digits</span>
+          </label>
+          <label>Department
+            <select name="department" required>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Neurology">Neurology</option>
+              <option value="Pediatrics">Pediatrics</option>
+              <option value="Orthopedics">Orthopedics</option>
+              <option value="General Medicine">General Medicine</option>
+              <option value="Dermatology">Dermatology</option>
+              <option value="Emergency">Emergency</option>
+            </select>
+          </label>
+          <label>Specialization <input name="specialization" required placeholder="e.g. Consultant Cardiologist" /></label>
+          <label>Shift
+            <select name="shift" required>
+              <option value="Morning">Morning (08:00 AM - 08:00 PM)</option>
+              <option value="Night">Night (08:00 PM - 08:00 AM)</option>
+            </select>
+          </label>
+          <label>OPD Room Number <input name="roomNumber" type="number" min="1" required placeholder="e.g. 108" /></label>
+          <label>Consultation Fee (PKR) <input name="consultationFee" type="number" min="0" value="2000" required /></label>
+          <label class="full">Base Salary (PKR) <input name="baseSalary" type="number" min="0" value="200000" required /></label>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeModal('doctorModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="doctorSubmitBtn">Register Doctor</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="nurseModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="nurseModalTitle">Add Nurse</h3>
+        <button class="close-btn" onclick="closeModal('nurseModal')">&times;</button>
+      </div>
+      <form id="nurseForm" class="modal-body">
+        <input type="hidden" name="id" id="nurseIdInput" />
+        <div class="form-grid">
+          <label>Full Name <input name="name" required placeholder="e.g. Mariam Noor" /></label>
+          <label>Age <input name="age" type="number" min="20" max="80" required /></label>
+          <label>Gender
+            <select name="gender"><option>Female</option><option>Male</option></select>
+          </label>
+          <label>Phone (11 digits)
+            <input name="phone" required maxlength="12" placeholder="0311-9876543" />
+          </label>
+          <label>CNIC (13 digits)
+            <input name="cnic" required maxlength="15" placeholder="35202-1234567-2" />
+          </label>
+          <label>Department
+            <select name="department" required>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Neurology">Neurology</option>
+              <option value="Pediatrics">Pediatrics</option>
+              <option value="Orthopedics">Orthopedics</option>
+              <option value="General Medicine">General Medicine</option>
+              <option value="Emergency">Emergency</option>
+            </select>
+          </label>
+          <label>Assigned Ward <input name="assignedWard" required placeholder="e.g. Ward-B" /></label>
+          <label>Shift
+            <select name="shift">
+              <option value="Morning">Morning (08:00 AM - 08:00 PM)</option>
+              <option value="Night">Night (08:00 PM - 08:00 AM)</option>
+            </select>
+          </label>
+          <label class="full">Base Salary (PKR) <input name="baseSalary" type="number" min="0" value="85000" required /></label>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeModal('nurseModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="nurseSubmitBtn">Register Nurse</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="appointmentModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Book Appointment</h3>
+        <button class="close-btn" onclick="closeModal('appointmentModal')">&times;</button>
+      </div>
+      <form id="appointmentForm" class="modal-body">
+        <div class="form-grid">
+          <div class="full field-block">
+            <span class="field-label">Select Patient</span>
+            <div class="combo" id="patientCombo">
+              <button type="button" class="combo-toggle" id="patientComboToggle" aria-haspopup="listbox" aria-expanded="false">
+                <span id="patientComboLabel" class="combo-placeholder">Select a patient...</span>
+                <span class="combo-caret" aria-hidden="true">&#9662;</span>
+              </button>
+              <div class="combo-panel" id="patientComboPanel" hidden>
+                <input type="text" class="combo-search" id="apptPatientSearch" placeholder="Search name, ID, CNIC, phone or disease..." autocomplete="off" />
+                <ul class="combo-list" id="patientComboList" role="listbox"></ul>
+              </div>
+              <input type="hidden" name="patientId" id="apptPatientSelect" />
+            </div>
+          </div>
+        </div>
+
+        <div id="apptPatientDiseaseBox" class="patient-disease-box"></div>
+
+        <label class="emergency-toggle-box">
+          <input type="checkbox" id="apptEmergencyToggle" name="emergency" />
+          <div>
+            <strong>Emergency Case (Immediate Walk-In)</strong>
+            <div class="field-hint">Removes date &amp; time selection and prioritizes Emergency assignment</div>
+          </div>
+        </label>
+
+        <div class="form-grid" id="apptDateTimeWrap">
+          <label>Date <input name="date" id="apptDateInput" type="date" required /></label>
+          <label>Shift
+            <select name="shift" id="apptShiftSelect">
+              <option value="Morning">Morning (08:00 AM - 08:00 PM)</option>
+              <option value="Night">Night (08:00 PM - 08:00 AM)</option>
+            </select>
+          </label>
+          <label class="full">Appointment Time (type your own)
+            <input type="time" name="timeInput" id="apptTimeInput" required />
+            <span class="field-hint" id="apptTimeHint">Type the time yourself. It must fall inside the selected shift.</span>
+          </label>
+        </div>
+
+        <div class="form-grid" style="margin-top: 12px;">
+          <label class="full">Disease / Reason for Visit (Auto-filled, editable)
+            <input name="reason" id="apptReasonInput" required placeholder="Patient disease / visit reason" />
+          </label>
+          <label class="full">Assigned Doctor (Auto-selected — Change manually anytime)
+            <select name="doctorId" id="apptDoctorSelect" required></select>
+          </label>
+        </div>
+
+        <div id="doctorMatchBanner" class="match-banner"></div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeModal('appointmentModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Confirm Booking &amp; Print Invoice</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="recordModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Electronic Medical Records (EMR)</h3>
+        <button class="close-btn" onclick="closeModal('recordModal')">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="emrPatientHeader" class="emr-header"></div>
+        <div id="emrList" class="emr-list"></div>
+        <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;" />
+        <h4 style="margin-bottom:10px;">Add New Clinical Record</h4>
+        <form id="recordForm">
+          <input type="hidden" name="patientId" id="recordPatientId" />
+          <div class="form-grid">
+            <label>Date <input name="date" type="date" value="2026-12-10" required /></label>
+            <label>Attending Doctor <input name="doctorName" required placeholder="Dr. Ayesha Siddiqui" /></label>
+            <label class="full">Diagnosis <input name="diagnosis" required placeholder="e.g. Acute Bronchitis" /></label>
+            <label class="full">Prescription <input name="prescription" required placeholder="e.g. Azithromycin 500mg OD x 5 days" /></label>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline" onclick="closeModal('recordModal')">Close</button>
+            <button type="submit" class="btn btn-primary">Append Record</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="billModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Generate Polymorphic Bill</h3>
+        <button class="close-btn" onclick="closeModal('billModal')">&times;</button>
+      </div>
+      <form id="billForm" class="modal-body">
+        <div class="form-grid">
+          <label>Patient <select name="patientId" id="billPatientSelect" required></select></label>
+          <label>Bill Type (Subclass)
+            <select name="billType" id="billTypeSelect">
+              <option value="Outpatient">OutpatientBill</option>
+              <option value="Inpatient">InpatientBill</option>
+            </select>
+          </label>
+          <label>Date <input name="date" type="date" value="2026-12-10" required /></label>
+          <label>Consultation Fee <input name="consultationFee" type="number" min="0" value="2000" required /></label>
+          <label>Medicine Fee <input name="medicineFee" type="number" min="0" value="1200" required /></label>
+          <label id="labFeeWrap">Lab / Diagnostics Fee
+            <input name="labFee" type="number" min="0" value="1500" />
+          </label>
+          <label class="inpatient-field" style="display:none;">Days Admitted
+            <input name="daysAdmitted" type="number" min="1" value="2" />
+          </label>
+          <label class="inpatient-field" style="display:none;">Daily Room Rate
+            <input name="dailyRoomRate" type="number" min="0" value="4000" />
+          </label>
+          <label class="inpatient-field full" style="display:none;">Procedure / Surgery Fee
+            <input name="procedureFee" type="number" min="0" value="5000" />
+          </label>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeModal('billModal')">Cancel</button>
+          <button type="submit" class="btn btn-primary">Generate Invoice</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="invoiceModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="invoiceModalTitle">Life Care Hospital Invoice</h3>
+        <button class="close-btn" onclick="closeModal('invoiceModal')">&times;</button>
+      </div>
+      <div class="modal-body" id="invoiceBody"></div>
+      <div class="modal-footer" id="invoiceFooter">
+        <button class="btn btn-outline" onclick="closeModal('invoiceModal')">Close</button>
+        <button class="btn btn-primary" onclick="printInvoice()">Print Invoice</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+1001|Ali Hassan|28|Male|0302-1122334|35202-1010101-1|O+|Chest tightness & mild arrhythmia|1|204|2026-12-08~Sinus Tachycardia~Bisoprolol 2.5mg OD + ECG Monitoring~Dr. Ayesha Siddiqui|2026-12-21
+1002|Hira Naveed|23|Female|0334-6677889|35202-2020202-2|Not Specified|Recurring migraine & vertigo|0|0|2026-12-09~Vestibular Migraine~Sumatriptan 50mg PRN + Hydration~Dr. Hamza Tariq|2026-12-21
+1003|Saad Mahmood|9|Male|0322-4455667|35202-3030303-3|B+|Child high fever and throat infection|0|0||2026-12-21
+1004|Nadia Jamil|54|Female|0300-9988776|35202-4040404-4|AB-|Knee joint pain & arthritis|1|312|2026-12-07~ACL Reconstruction Post-Op~Physiotherapy + Ibuprofen 400mg BD~Dr. Bilal Ahmed|2026-12-21
